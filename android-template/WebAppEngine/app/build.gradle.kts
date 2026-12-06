@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.profiler.book"
+        applicationId = "auto.fatema.app"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
