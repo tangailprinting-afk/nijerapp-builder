@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "auto.fatema.app"
+        applicationId = "maryyam.app.mim"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
