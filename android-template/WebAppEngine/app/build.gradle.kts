@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "maryyam.app.mim"
+        applicationId = "bhojan.kutir.app"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
